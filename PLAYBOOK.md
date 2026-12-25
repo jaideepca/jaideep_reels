@@ -1,6 +1,8 @@
-# Weekly Reel playbook (for the Monday scheduled run)
+# Daily posting playbook (Reels, carousels and single posts). Sections 1 to 8 describe the Reel build; section 9 (daily plan), 10 (verification) and 11 (ICAI rules) override anything earlier.
 
-Goal: one Reel per week for @jaideep.ca, made and posted without a human. Niche: India GST, income tax, TDS, MCA/ROC, RBI, for SMEs and professionals.
+If anything in an earlier section conflicts with sections 9 to 11, sections 9 to 11 win.
+
+Goal: one item a day (Reel, carousel or single post by weekday) for @jaideep.ca, made and posted without a human. Niche: India GST, income tax, TDS, MCA/ROC, RBI, for SMEs and professionals.
 Brand rules: closing line is only "Consultancy Before Compliance". Restrained professional look (emerald and gold, already in the engine). No internal notes on screen. Every dated or rule-based slide carries "Verify before filing." No phone number or email on any slide or scene (see section 11).
 
 ## 0. Before anything
@@ -20,7 +22,7 @@ Every number, date, section, rate and limit on screen or in the caption needs ei
 - Say "as notified" for rules, and keep "Verify before filing." on every dated scene.
 
 ## 4. Script
-30 to 50 seconds, 5 to 8 scenes, vertical 1080x1920. Hook in the first 2 seconds (a question or a number). One idea per scene, short sentences, plain words. Last scene: a comment keyword (a short caps word) plus "Consultancy Before Compliance". Caption: 6 to 9 short lines, keyword-rich first line, save/send prompt, comment keyword, "Consultancy Before Compliance", "Verify before filing.", then 3 to 5 hashtags.
+30 to 50 seconds, 5 to 8 scenes, vertical 1080x1920. Hook in the first 2 seconds (a question or a number). One idea per scene, short sentences, plain words. Last scene: "Save this" or "Send this to someone who files", plus "Consultancy Before Compliance" (NO comment keyword, NO phone). Caption: 6 to 9 short lines, topic-rich first line, save/send prompt, "Consultancy Before Compliance", "Verify before filing.", then 3 to 5 hashtags. Never put drafting notes, alternative versions or comments to the owner in a caption or on a slide.
 
 ## 5. Build the episode
 Copy `episodes/2026-12-25_gstr9.py` to `episodes/<YYYY-MM-DD>_<slug>.py` and rewrite the scenes. Rules that avoid overflow:
@@ -48,13 +50,13 @@ Full plan: "Instagram growth plan for @jaideep.ca, Jan to Mar 2027" (Claude doc 
 - Pillars and share: deadline alerts 25%, plain-English explainers 25%, notices and penalties 15%, GeM and MSME selling 10%, NGO/trust/company set-up 10%, proof and people 10%, CA plus AI 5%. Pick the topic that fits the week's nearest real deadline.
 - Reel: hook in the first 2 seconds (rupee figure, date or question), 30 to 45 s, one idea, captions on, text large. Keep first-3-second skip rate under 55%.
 - Caption: first line states the topic in plain words (e.g. "GSTR-9 due date and late fee"). 3 to 5 topic hashtags. Call to action: only "Save this" or "Send this to someone who files". No phone number, no "call us", no "DM us", no offers. See section 11 (ICAI advertisement rules). Do NOT ask people to comment a keyword. End with "Consultancy Before Compliance" and, on dated posts, "Verify before filing."
-- Post time: Monday 9 to 11 am IST unless the Monday run is later; prefer morning slots.
+- Post time: the daily run starts at 11:11 am IST (owner's choice); do not change it.
 - Law: the Income-tax Act 2025 replaced the 1961 Act from 1 April 2026 (tax year 2026-27 onward). FY 2025-26 income and AY 2026-27 returns remain under the 1961 Act. Always name the correct Act and section for the period the post covers, and verify section numbers against incometaxindia.gov.in.
 - Do not invent client stories or testimonials. Proof content only from material the owner supplied.
 - Posting authority: see section 9 (one post per daily run, owner-approved on 25 Dec 2026).
 
 ## 9. Daily plan (owner-approved 25 Dec 2026, 5:08 pm IST)
-One scheduled run per day at 08:43 IST publishes exactly ONE item, chosen by weekday (IST date from `date`):
+One scheduled run per day at 11:11 IST publishes exactly ONE item, chosen by weekday (IST date from `date`):
 - Mon, Wed, Fri: Reel (sections 1 to 7 above, `create_video_post`).
 - Tue, Sat: carousel, 5 to 8 slides (`create_carousel_post`).
 - Thu, Sun: single static post (`create_image_post`), e.g. "date of the week", one rule, one rate, one limit.
