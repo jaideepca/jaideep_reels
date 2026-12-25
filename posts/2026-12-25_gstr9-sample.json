@@ -1,0 +1,9 @@
+{"kind":"carousel","name":"gstr9-sample","dated":true,
+"caption":"Sample only. Not for posting.",
+"slides":[
+{"type":"cover","kicker":"6 DAYS LEFT","title":"Do you have to file GSTR-9?","sub":"Annual return for FY 2025-26. Your turnover decides it."},
+{"type":"points","kicker":"WHO FILES","title":"Three turnover bands, three answers.","items":[["Up to 2 crore","GSTR-9 is optional for you."],["2 to 5 crore","GSTR-9 is required. GSTR-9C is not."],["Above 5 crore","GSTR-9 and a self-certified GSTR-9C, filed after GSTR-9."]]},
+{"type":"table","kicker":"THE DATE","title":"One deadline for both returns.","rows":[["31 Dec 2026","GSTR-9 and GSTR-9C for FY 2025-26"],["PAN-wise","Turnover is counted across all GSTINs under one PAN"],["Each GSTIN","Still files its own annual return"]]},
+{"type":"stat","kicker":"DUE DATE","big":"31 DEC","title":"GSTR-9 and 9C","sub":"FY 2025-26. Late fee applies after this date.","note":"Verify before filing."},
+{"type":"close","title":"Save this for your filing week.","cta":"Send this to someone who files GSTR-9"}
+]}

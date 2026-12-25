@@ -47,8 +47,22 @@ Full plan: "Instagram growth plan for @jaideep.ca, Jan to Mar 2027" (Claude doc 
 - Audience: Indian business owners and professionals aged 25 to 54 who need GST, tax audit, ROC, NGO/trust and notice help. Never use trend or #viral hashtags (they performed worst and attract the wrong audience).
 - Pillars and share: deadline alerts 25%, plain-English explainers 25%, notices and penalties 15%, GeM and MSME selling 10%, NGO/trust/company set-up 10%, proof and people 10%, CA plus AI 5%. Pick the topic that fits the week's nearest real deadline.
 - Reel: hook in the first 2 seconds (rupee figure, date or question), 30 to 45 s, one idea, captions on, text large. Keep first-3-second skip rate under 55%.
-- Caption: first line states the topic in plain words (e.g. "GSTR-9 due date and late fee"). 3 to 5 topic hashtags. One comment keyword per post: GST (monthly checklist), AUDIT (tax audit self-check), GEM (GeM checklist), NGO (12A, 80G, FCRA checklist), NOTICE (free 15-minute notice review). End with "Consultancy Before Compliance" and "Verify before filing."
+- Caption: first line states the topic in plain words (e.g. "GSTR-9 due date and late fee"). 3 to 5 topic hashtags. Call to action: "Save this and send it to someone who files" and the phone number 99842 89289. Do NOT ask people to comment a keyword: nobody is authorised to auto-reply to comments or DMs, so a keyword would go unanswered. End with "Consultancy Before Compliance" and, on dated posts, "Verify before filing."
 - Post time: Monday 9 to 11 am IST unless the Monday run is later; prefer morning slots.
 - Law: the Income-tax Act 2025 replaced the 1961 Act from 1 April 2026 (tax year 2026-27 onward). FY 2025-26 income and AY 2026-27 returns remain under the 1961 Act. Always name the correct Act and section for the period the post covers, and verify section numbers against incometaxindia.gov.in.
 - Do not invent client stories or testimonials. Proof content only from material the owner supplied.
-- Posting authority is still ONE Reel per week unless the owner approves more.
+- Posting authority: see section 9 (one post per daily run, owner-approved on 25 Dec 2026).
+
+## 9. Daily plan (owner-approved 25 Dec 2026, 5:08 pm IST)
+One scheduled run per day at 08:43 IST publishes exactly ONE item, chosen by weekday (IST date from `date`):
+- Mon, Wed, Fri: Reel (sections 1 to 7 above, `create_video_post`).
+- Tue, Sat: carousel, 5 to 8 slides (`create_carousel_post`).
+- Thu, Sun: single static post (`create_image_post`), e.g. "date of the week", one rule, one rate, one limit.
+Topic choice: ALL services are in scope (GST, income tax, TDS, ROC/MCA, audit, GeM/MSME, NGO/trust, RBI/loans, labour/FSSAI basics). Pick by the LATEST first: (1) a statutory deadline falling in the next 14 days, (2) a new notification, circular, rate or rule from the past 7 days, (3) otherwise an evergreen explainer. Never repeat a topic within 6 weeks (check posted.json). Never post about dates already past.
+Carousel and static posts:
+1. Write a JSON spec in `posts/<YYYY-MM-DD>_<slug>.json` (format in the docstring of `engine/make_post.py`; copy `posts/2026-12-25_gstr9-sample.json`). Carousel: cover, 2 to 5 content slides (points, table, stat), close. The close slide carries the CTA line. Put the full caption in `caption`.
+2. `python3 engine/make_post.py posts/<spec>.json --preview`, read `preview_post.jpg`, fix anything cramped. The renderer exits with OVERFLOW if text does not fit: shorten the text, never lower the font by hand.
+3. `python3 engine/make_post.py posts/<spec>.json posts/<YYYY-MM-DD>_<slug>/` writes slide-1.jpg ... Commit and push the folder.
+4. Wait until `curl -sI https://raw.githubusercontent.com/jaideepca/jaideep_reels/main/posts/<folder>/slide-1.jpg` returns 200, then post with Windsor connector `instagram`: `create_carousel_post` (`image_urls` in order, `caption`) or `create_image_post` (`image_url`, `caption`, `alt_text`). Retry at most once. If it fails, send the slide files to the owner (SendUserFile) and push-notify.
+5. Fact gate and "Verify before filing." rules are identical to Reels. Log the result in `posted.json` (date, type, topic, permalink from Windsor).
+Safety: PAUSE file stops everything. One post per run, nothing else (no comments, DMs, stories, deletions or edits).
