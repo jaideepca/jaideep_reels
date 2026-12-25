@@ -47,7 +47,7 @@ Send a push notification with one line: what was posted and the link, or why not
 ## 8. Growth strategy rules (added 25 Dec 2026, from the growth plan)
 Full plan: "Instagram growth plan for @jaideep.ca, Jan to Mar 2027" (Claude doc owned by the account owner). Rules the weekly run must follow:
 - Audience: Indian business owners and professionals aged 25 to 54 who need GST, tax audit, ROC, NGO/trust and notice help. Never use trend or #viral hashtags (they performed worst and attract the wrong audience).
-- Pillars and share: deadline alerts 25%, plain-English explainers 25%, notices and penalties 15%, GeM and MSME selling 10%, NGO/trust/company set-up 10%, proof and people 10%, CA plus AI 5%. Pick the topic that fits the week's nearest real deadline.
+- Pillars and share: SUPERSEDED by section 12 (topic scope, owner decision 25 Dec 2026).
 - Reel: hook in the first 2 seconds (rupee figure, date or question), 30 to 45 s, one idea, captions on, text large. Keep first-3-second skip rate under 55%.
 - Caption: first line states the topic in plain words (e.g. "GSTR-9 due date and late fee"). 3 to 5 topic hashtags. Call to action: only "Save this" or "Send this to someone who files". No phone number, no "call us", no "DM us", no offers. See section 11 (ICAI advertisement rules). Do NOT ask people to comment a keyword. End with "Consultancy Before Compliance" and, on dated posts, "Verify before filing."
 - Post time: the daily run starts at 11:11 am IST (owner's choice); do not change it.
@@ -60,7 +60,7 @@ One scheduled run per day at 11:11 IST publishes exactly ONE item, chosen by wee
 - Mon, Wed, Fri: Reel (sections 1 to 7 above, `create_video_post`).
 - Tue, Sat: carousel, 5 to 8 slides (`create_carousel_post`).
 - Thu, Sun: single static post (`create_image_post`), e.g. "date of the week", one rule, one rate, one limit.
-Topic choice: ALL services are in scope (GST, income tax, TDS, ROC/MCA, audit, GeM/MSME, NGO/trust, RBI/loans, labour/FSSAI basics). Pick by the LATEST first: (1) a statutory deadline falling in the next 14 days, (2) a new notification, circular, rate or rule from the past 7 days, (3) otherwise an evergreen explainer. Never repeat a topic within 6 weeks (check posted.json). Never post about dates already past.
+Topic choice: only the seven topics in section 12 are in scope. Pick by the LATEST first: (1) a statutory deadline falling in the next 14 days, (2) a new notification, circular, rate or rule from the past 7 days, (3) otherwise an evergreen explainer. Never repeat a topic within 6 weeks (check posted.json). Never post about dates already past.
 Carousel and static posts:
 1. Write a JSON spec in `posts/<YYYY-MM-DD>_<slug>.json` (format in the docstring of `engine/make_post.py`; copy `posts/2026-12-25_gstr9-sample.json`). Carousel: cover, 2 to 5 content slides (points, table, stat), close. The close slide carries the CTA line. Put the full caption in `caption`.
 2. `python3 engine/make_post.py posts/<spec>.json --preview`, read `preview_post.jpg`, fix anything cramped. The renderer exits with OVERFLOW if text does not fit: shorten the text, never lower the font by hand.
@@ -89,3 +89,16 @@ Rules for every post, caption, reply and slide until the owner confirms otherwis
 - No asking people to follow or like the page.
 - Audit, attest and other CA-exclusive services: explain the rule, never promote the service.
 - Replies: answer questions about the post only in general terms and invite people to message the profile if they wish to discuss their case; reply to people who message first. Do not solicit.
+
+## 12. Topic scope (owner decision, 25 Dec 2026, 6:39 pm IST)
+The owner chose seven topics. Every post belongs to exactly one:
+1. Income tax (includes TDS/TCS, advance tax, ITR, the Income-tax Act 2025 transition)
+2. GST
+3. Audit (tax audit, statutory audit, internal audit basics, audit reports and forms)
+4. Export and import (IEC, GST on exports and LUT/refunds, customs duty drawback, RoDTEP/RoSCTL, Export Promotion Mission and other DGFT/CBIC schemes, FEMA realisation, subsidy and incentive treatment in tax and GST)
+5. Banking advisory (RBI circulars and rate changes, EMI and loan terms, credit and overdraft facilities, MSME credit schemes, bank compliance for borrowers, how to read a sanction letter)
+6. Project loan (project report and CMA data, term loan vs working capital, margin money, subsidy-linked loans and credit-guarantee schemes, what a bank checks)
+7. E-commerce (GST for sellers and TCS, marketplace rules, cross-border e-commerce exports, FDI and FEMA rules for e-commerce, income tax on online sellers)
+Not in rotation unless a deadline or rule change makes one unavoidable and it fits a topic above: ROC/MCA, NGO and trusts, GeM, labour and FSSAI.
+Target mix per 4 weeks (28 posts): income tax 5, GST 5, audit 4, export-import 5, banking advisory 3, project loan 3, e-commerce 3. Pick by urgency first (deadline within 14 days, rule change in the last 7 days), then by whichever topic is furthest below its share in posted.json. Log the topic number in posted.json.
+Fact sources by topic: income tax incometaxindia.gov.in and egazette.gov.in; GST cbic.gov.in and gst.gov.in; audit icai.org and the Income-tax and Companies Act texts; export-import dgft.gov.in, cbic.gov.in, rbi.org.in, pib.gov.in; banking and project loan rbi.org.in, sidbi.in, mudra.org.in, dfs.gov.in, pib.gov.in; e-commerce cbic.gov.in, dpiit.gov.in, rbi.org.in. Scheme names, subsidy rates, fees and limits are the most error-prone: take each from the scheme's own notification or portal, quote it in the source log, and add "Verify before applying". Never promise, imply or advertise getting a subsidy, a loan or an approval. Banking and loan posts are educational: no "we arrange loans", no lender names or products as recommendations.
