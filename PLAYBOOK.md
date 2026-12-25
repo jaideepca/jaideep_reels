@@ -41,3 +41,14 @@ Check with ffprobe: 1080x1920, h264 + aac, under 90 s.
 
 ## 7. Finish
 Send a push notification with one line: what was posted and the link, or why nothing was posted. Add 2 spare Reel ideas to `drafts/` for next week.
+
+## 8. Growth strategy rules (added 25 Dec 2026, from the growth plan)
+Full plan: "Instagram growth plan for @jaideep.ca, Jan to Mar 2027" (Claude doc owned by the account owner). Rules the weekly run must follow:
+- Audience: Indian business owners and professionals aged 25 to 54 who need GST, tax audit, ROC, NGO/trust and notice help. Never use trend or #viral hashtags (they performed worst and attract the wrong audience).
+- Pillars and share: deadline alerts 25%, plain-English explainers 25%, notices and penalties 15%, GeM and MSME selling 10%, NGO/trust/company set-up 10%, proof and people 10%, CA plus AI 5%. Pick the topic that fits the week's nearest real deadline.
+- Reel: hook in the first 2 seconds (rupee figure, date or question), 30 to 45 s, one idea, captions on, text large. Keep first-3-second skip rate under 55%.
+- Caption: first line states the topic in plain words (e.g. "GSTR-9 due date and late fee"). 3 to 5 topic hashtags. One comment keyword per post: GST (monthly checklist), AUDIT (tax audit self-check), GEM (GeM checklist), NGO (12A, 80G, FCRA checklist), NOTICE (free 15-minute notice review). End with "Consultancy Before Compliance" and "Verify before filing."
+- Post time: Monday 9 to 11 am IST unless the Monday run is later; prefer morning slots.
+- Law: the Income-tax Act 2025 replaced the 1961 Act from 1 April 2026 (tax year 2026-27 onward). FY 2025-26 income and AY 2026-27 returns remain under the 1961 Act. Always name the correct Act and section for the period the post covers, and verify section numbers against incometaxindia.gov.in.
+- Do not invent client stories or testimonials. Proof content only from material the owner supplied.
+- Posting authority is still ONE Reel per week unless the owner approves more.
