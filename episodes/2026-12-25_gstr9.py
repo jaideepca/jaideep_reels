@@ -108,7 +108,7 @@ def S8(c,t,d):
     words(c,["Comment","\u201cGSTR9\u201d"],90,690,120,t,0.2)
     p=eb(seg(t,1.4,0.5)); c.save(); c.translate(510,1070); c.scale(p,p); rr(c,-420,-65,840,130,65,BLUE); txt(c,0,16,"Free GST annual return check",36,ONACC,True,1,"c"); c.restore()
     txt(c,90,1290,"Consultancy Before Compliance",40,INK,True,eo(seg(t,2.2,0.5)))
-    txt(c,90,1346,"CA Jaideep \u00b7 Varanasi \u00b7 99842 89289",28,SOFT,False,eo(seg(t,2.6,0.5)))
+    txt(c,90,1346,"CA Jaideep \u00b7 Varanasi \u00b7 @jaideep.ca",28,SOFT,False,eo(seg(t,2.6,0.5)))
     txt(c,90,1396,"Save this and send it to a client.",28,SOFT,False,eo(seg(t,3.0,0.5)))
     foot(c,"Verify before filing.",t,3.4)
 SC=[S1,S2,S3,S4,S5,S6,S7,S8]

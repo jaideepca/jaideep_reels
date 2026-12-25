@@ -141,7 +141,7 @@ def s_close(c, P, s):
         for k, l in enumerate(cl): text(c, M+40, y+20+36+k*48, l, sz, P["INK"])
         y += h + 40
     text(c, M, y+30, "Consultancy Before Compliance", 40, P["GOLD"]); y += 100
-    text(c, M, y, "CA Jaideep  |  99842 89289  |  jaideepca.com", 28, P["SOFT"], False)
+    text(c, M, y, "CA Jaideep  |  @jaideep.ca", 28, P["SOFT"], False)
     if y > BOT + 60: raise Overflow("close too tall")
     return
 

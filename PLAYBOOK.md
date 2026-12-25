@@ -1,7 +1,7 @@
 # Weekly Reel playbook (for the Monday scheduled run)
 
 Goal: one Reel per week for @jaideep.ca, made and posted without a human. Niche: India GST, income tax, TDS, MCA/ROC, RBI, for SMEs and professionals.
-Brand rules: closing line is only "Consultancy Before Compliance". Restrained professional look (emerald and gold, already in the engine). No internal notes on screen. Every dated or rule-based slide carries "Verify before filing." Phone 99842 89289 is allowed on the last scene.
+Brand rules: closing line is only "Consultancy Before Compliance". Restrained professional look (emerald and gold, already in the engine). No internal notes on screen. Every dated or rule-based slide carries "Verify before filing." No phone number or email on any slide or scene (see section 11).
 
 ## 0. Before anything
 1. Today's real date: run `date`. Use IST. Never build deadline content from memory of the date.
